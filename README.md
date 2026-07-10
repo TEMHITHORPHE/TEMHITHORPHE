@@ -16,7 +16,7 @@
 
  #### 🧱 STACK 🧱
 - 🚀 [Rust](https://www.rust-lang.org/) Systems Engineer & Security Researcher.
-- 🌱 Current learnings: [React Native](https://reactnative.dev/), [ROS2](https://docs.ros.org/en/kilted/index.html) interfaces; nodes and messaging layer (e.g [zenoh](https://zenoh.io/docs/overview/what-is-zenoh/)), [Sensor Fusion](https://en.wikipedia.org/wiki/Sensor_fusion) in UAV Systems.
+- 🌱 Current learnings: [KCNA](https://www.cncf.io/training/certification/kcna/), [ROS2](https://docs.ros.org/en/kilted/index.html) interfaces; nodes and messaging layer (e.g [zenoh](https://zenoh.io/docs/overview/what-is-zenoh/)), [Sensor Fusion](https://en.wikipedia.org/wiki/Sensor_fusion) in UAV Systems.
 - 🔭 FrontEnd Development with [AstrO](https://astro.build), [ReactJS](https://react.dev), [RemixJS](https://remix.run/), [NextJS](https://nextjs.org), [Tauri](https://tauri.app/).
 - 🔭 Backend Engineer [Rust](https://www.rust-lang.org/), [NodeJs[Express]](https://expressjs.com/), [Python](https://www.python.org/).
 - 🤔 I dabble in blockchain related development, Polkadot, EVM, Stellar, SUi.
