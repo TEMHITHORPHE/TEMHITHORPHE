@@ -15,11 +15,11 @@
 
 
  #### 🧱 STACK 🧱
-- 🚀 [Rust](https://www.rust-lang.org/) Systems Engineer & Security Researcher.
-- 🌱 Current learnings: [KCNA](https://www.cncf.io/training/certification/kcna/), [ROS2](https://docs.ros.org/en/kilted/index.html) interfaces; nodes and messaging layer (e.g [zenoh](https://zenoh.io/docs/overview/what-is-zenoh/)), [Sensor Fusion](https://en.wikipedia.org/wiki/Sensor_fusion) in UAV Systems.
+- 🚀 [Kubernetes Certified Cloud Engineer](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/), [Rust](https://www.rust-lang.org/) Systems Engineer & Security Researcher.
+- 🌱 Current learnings: [Terrafrom](https://developer.hashicorp.com/terraform/), [ROS2](https://docs.ros.org/en/kilted/index.html) interfaces; nodes and messaging layer (e.g [zenoh](https://zenoh.io/docs/overview/what-is-zenoh/)), [Sensor Fusion](https://en.wikipedia.org/wiki/Sensor_fusion) in UAV Systems.
 - 🔭 FrontEnd Development with [AstrO](https://astro.build), [ReactJS](https://react.dev), [RemixJS](https://remix.run/), [NextJS](https://nextjs.org), [Tauri](https://tauri.app/).
-- 🔭 Backend Engineer [Rust](https://www.rust-lang.org/), [NodeJs[Express]](https://expressjs.com/), [Python](https://www.python.org/).
-- 🤔 I dabble in blockchain related development, Polkadot, EVM, Stellar, SUi.
+- 🔭 Backend Engineer [Rust](https://www.rust-lang.org/), [NodeJs[Express|Nestjs]](https://expressjs.com/), [Python](https://www.python.org/).
+- 🤔 I dabble in blockchain related development, EVM, Stellar, SUi.
 - 🔭 Expert in Chrome and Browser APIs for buiding Chrome, Safari, Edge, firefox, and other Browser Extensions.
 - 🔭 Web Scraping and Data Wrangling/Cleaning with SQL & Python (playwright, Selenium, cdp, lightpanda etc.).
 - 👯 I’m looking to collaborate on Web3, Web2, Mobile and Desktop development.
@@ -33,7 +33,7 @@
 - Was a lover of all things [Mandiant](https://www.mandiant.com/) 😀.
 - Build Bots for fun and profit . . . mostly profit.
 - Ransom | Mavin Gaye | Ren are awesome musicians.
-- Top 20 (since last i checked) [CyberTalent Leaderboard](https://cybertalents.com/worldrank) National level. (l don't ask for my global rank, embarrasing 😅)
+- Top 20 (since last i checked) [CyberTalent Leaderboard](https://cybertalents.com/worldrank) National level. (don't ask for my global rank, embarrasing 😅)
 
 
 ### Languages and Tools:
@@ -62,11 +62,10 @@
 
 
 #### He could work in my company as:
-- [Backend Developer](#), [Frontend Developer](#), [Software Developer](#), [Junior Engineer](#) ... who knows 🤷
+- [Backend Developer](#), [Frontend Developer](#), [Software Developer](#), [Cloud Engineer](#) ... who knows 🤷
 
 #### Developer At:
-- [phoenix labs ng](#)
-- [MiraClues Inc](#)
+- [MiraClue Inc](https://miraclue.org)
 
 #### Worked As:
 - [Network Hardware Intern @ Baze University](#)
