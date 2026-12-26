@@ -16,7 +16,7 @@
 
  #### 🧱 STACK 🧱
 - 🚀 [Kubernetes Certified Cloud Engineer](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/), [Rust](https://www.rust-lang.org/) Systems Engineer & Security Researcher.
-- 🌱 Current learnings: [Terrafrom](https://developer.hashicorp.com/terraform/), [ROS2](https://docs.ros.org/en/kilted/index.html) interfaces; nodes and messaging layer (e.g [zenoh](https://zenoh.io/docs/overview/what-is-zenoh/)), [Sensor Fusion](https://en.wikipedia.org/wiki/Sensor_fusion) in UAV Systems.
+- 🌱 Current learnings: [Terraform](https://developer.hashicorp.com/terraform/), [ROS2](https://docs.ros.org/en/kilted/index.html) interfaces; nodes and messaging layer (e.g [zenoh](https://zenoh.io/docs/overview/what-is-zenoh/)), [Sensor Fusion](https://en.wikipedia.org/wiki/Sensor_fusion) in UAV Systems.
 - 🔭 FrontEnd Development with [AstrO](https://astro.build), [ReactJS](https://react.dev), [RemixJS](https://remix.run/), [NextJS](https://nextjs.org), [Tauri](https://tauri.app/).
 - 🔭 Backend Engineer [Rust](https://www.rust-lang.org/), [NodeJs[Express|Nestjs]](https://expressjs.com/), [Python](https://www.python.org/).
 - 🤔 I dabble in blockchain related development, EVM, Stellar, SUi.
